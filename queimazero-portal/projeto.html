@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsividade.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<title>PROJETO QueimaZero</title>
+</head>
+<body>
+  <header>
+    <section class="menu-global">
+      <div class="contain">
+        <div class="logo-container">
+          <a href="index.html" class="logo-link">
+            <img src="img/logo.png" alt="LOGO QUEIMAZERO" class="logo-footer">
+          </a>
+        </div>
+        <nav class="navigation" aria-label="Menu principal">
+          <div class="hamb">
+            <input type="checkbox" id="menuhamb" class="container__botao" />
+            <label for="menuhamb">
+              <span class="hamburguer"></span>
+              <img src="/img/Hamburger_icon.svg.png" alt="Menu do site" />
+            </label>
+            <ul class="lista-hamb">
+              <li class="categorias">Navegação</li>
+              <li><a href="index.html">Início</a></li>
+              <li><a href="projeto.html">Projeto</a></li>
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="integrantes.html">Integrantes</a></li>
+              <li><a href="contato.html">Contato</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="imgamazon-slideshow" role="img" aria-label="Imagem da floresta amazônica">
+        <div class="imgamazon">
+          <h2 class="titulo-main">Protegendo Agricultores das Queimadas</h2>
+        </div>
+      </div>
+    </section>
+  </header>
+
+
+<div class="blocoum__projeto">
+  <h3>O que é o projeto?</h3>
+  <p>O Queimada Zero é uma ferramenta que envia alertas de queimadas direto no WhatsApp, ajudando agricultores a se protegerem.</p>
+  <div class="layout-projeto">
+
+    <div class="graficoqueimadas">
+      <div class="slidedemeses">
+        <div class="mesporslide">
+          <div class="slide"><img src="/img/janeiro_grafico.svg" alt="Janeiro"></div>
+          <div class="slide"><img src="/img/fevereiro_grafico.svg" alt="Fevereiro"></div>
+          <div class="slide"><img src="/img/marco_grafico.svg" alt="Março"></div>
+          <div class="slide"><img src="/img/abril_grafico.svg" alt="Abril"></div>
+          <div class="slide"><img src="/img/maio_grafico.svg" alt="Maio"></div>
+        </div>
+        <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+        <button class="next" onclick="moveSlide(1)">&#10095;</button>
+      </div>
+    </div>
+
+    <div class="blocotexto__projeto">
+      <p>Os gráficos mostram claramente como as queimadas não seguem um padrão único. Por exemplo, em janeiro, 
+        a maior parte da área queimada estava na Amazônia e na Caatinga, enquanto em maio o destaque negativo foi o Cerrado, 
+        que respondeu sozinho por mais de 72% da área queimada. Isso revela como o risco muda ao longo do ano e de acordo com 
+        o bioma, o que dificulta para o agricultor saber quando sua região está mais vulnerável.</p>
+      <p>A solução Queimada Zero funciona monitorando dados de satélite em tempo real. 
+        Quando um foco de calor é identificado próximo, um alerta é enviado pelo WhatsApp, 
+        junto com orientações para agir.  Além dos alertas, oferece também dicas práticas de prevenção, 
+        planejamento agrícola e orientação para agir antes que o fogo cause danos.</p>
+    </div>
+  </div>
+</div>
+
+
+        <div class="blocotexto__projeto">
+          <h3>NEWSLETTER</h3>
+        </div>
+
+     <h2 id="atualizacoes-newsletter">Inscreva-se no boletim de ocorrências abaixo e receba localizações de queimadas próximas à sua casa! </h2>
+<section class="newsletter" aria-label="Formulário de contato">
+  <form class="formularionewsletter" id="formnewsletter" novalidate>
+
+    <div class="newsletter__pai">
+      <label for="nomenewsletter">Digite seu nome!</label>
+      <input type="text" id="nomenewsletter" placeholder="seu nome" aria-describedby="nome-erro" required>
+      <span id="nome-erro" class="error-message" role="alert" aria-live="assertive"></span>
+
+      <div class="email__numero">
+        <div class="campo">
+          <label for="emailnewsletter">Digite seu email!</label>
+          <input type="email" id="emailnewsletter" placeholder="seu email" aria-describedby="email-erro" required>
+          <span id="email-erro" class="error-message" role="alert" aria-live="assertive"></span>
+        </div>
+
+        <div class="campo">
+          <label for="celularnewsletter">Digite seu número de celular!</label>
+          <input type="tel" name="celular" id="celularnewsletter" placeholder="seu numero de celular" aria-describedby="celular-erro" required>
+          <span id="celular-erro" class="error-message" role="alert" aria-live="assertive"></span>
+        </div>
+      </div>
+
+      <div class="checkbox__newsletter">
+        <input type="checkbox" id="newsletterassine" name="newsletter" value="sim">
+        <label for="newsletterassine">Deseja receber novidades sobre queimadas e sobre o projeto Queimada Zero?</label>
+      </div>
+
+      <input type="submit" value="Enviar" id="enviarnewsletter" aria-label="Enviar inscrição para newsletter">
+      <div id="mensagem-sucesso" role="alert" aria-live="polite"></div>
+    </div>
+  </form>
+
+</section>
+<div class="entreemcontato"><a href="contato.html">Ainda tem dúvidas? Entre em contato! </a></div>
+
+<div class="blocodois__projeto">
+<h3>Por que assinar? </h3>
+      <p> Ao se inscrever, você recebe alertas de queimadas próximas à sua casa ou propriedade, com informações em tempo real direto no seu WhatsApp. 
+        Proteja sua produção, evite perdas e tome decisões com mais segurança. Além dos alertas, você também recebe dicas de prevenção e recomendações 
+        simples para reduzir riscos e proteger quem você ama. Tudo de forma gratuita, rápida e fácil. </p>
+
+    </div>
+
+    <div class="dicasdeprevencao">
+      <h3>Deseja dicas de prevenção? leia abaixo! </h3>
+      <div class="prevenir">
+        <p>🌾 Mantenha o terreno limpo: Remova folhas secas, galhos e restos de plantio.</p>
+      </div>
+      <div class="prevenir">
+        <p>🔥 Evite usar fogo: Não queime lixo, pastagem ou restos de cultivo, principalmente na seca.</p>
+      </div>
+      <div class="prevenir">
+        <p>🚫 Crie aceiros: Faixas livres de vegetação ajudam a impedir que o fogo se espalhe.</p>
+      </div>
+      <div class="prevenir">
+        <p>👀 Fique atento: Se perceber fumaça ou calor, verifique a origem imediatamente.</p>
+      </div>
+      <div class="prevenir">
+        <p>📞 Acione ajuda: Em caso de foco de incêndio, avise os bombeiros ou a defesa civil local.</p>
+      </div>
+      <div class="prevenir">
+        <p>🗓️ Acompanhe os alertas: Fique sempre informado sobre riscos na sua região.</p>
+      </div>
+    </div>
+
+   <footer class="footer">
+    <div class="container-footer">
+      <div class="logo-section">
+        <img src="img/logo.png" alt="LOGO QUEIMAZERO" class="logo-footer">
+        <h3>Queimada Zero</h3>
+        <p>Alerta de queimadas para pequenos agricultores</p>
+      </div>
+      
+      <div class="links-section">
+        <h4>Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projeto.html">Projeto</a></li>
+          <li><a href="integrantes.html">Sobre Nós</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      
+      <div class="contact-section">
+        <h4>Contato</h4>
+        <p>Av. Agricultura, 456 - Zona Rural</p>
+        <p>São Paulo - SP, 01234-000</p>
+        <p>contato@queimadazero.org.br</p>
+      </div>
+    </div>
+    
+    <div class="copyright">
+      <p>© 2025 Queimada Zero - Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script src="script/newsletterscript.js"></script>
+  <script>window.watsonAssistantChatOptions = {
+      integrationID: "647890de-2641-4a41-943d-7ebb11f75f91", // The ID of this integration.
+      region: "au-syd", // The region your integration is hosted in.
+      serviceInstanceID: "8a62de1e-6a16-4c10-913c-4f4c87ab7335", // The ID of your service instance.
+      onLoad: async (instance) => { await instance.render(); }
+    };
+    setTimeout(function(){
+      const t=document.createElement('script');
+      t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+      document.head.appendChild(t);
+    });
+  </script>
+</body>
+</html>
